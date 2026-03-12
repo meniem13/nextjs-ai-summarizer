@@ -1,10 +1,7 @@
-const dotenv = require('dotenv');
-
-const { parsed } = dotenv.config({ path: '.env' });
-
 module.exports = {
   env: {
-    RAPID_API_KEY: parsed.RAPID_API_KEY,
+    RAPID_API_KEY: process.env.RAPID_API_KEY,
   },
-  // Your other configurations...
+  // Other Next.js configurations...
 };
+console.log("RAPID_API_KEY:", process.env.RAPID_API_KEY);
